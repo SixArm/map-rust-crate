@@ -2,6 +2,7 @@
 name = "map"
 version = "1.3.0"
 edition = "2021"
+rust-version = "1.99"
 authors = ["Joel Parker Henderson <joel@joelparkerhenderson.com>"]
 description = "This crate provides a `map!` macro and related macros. These can create a HashMap collection, can insert key-value pairs, and can remove key-value pairs. Inspired by the `vec!` macro."
 repository = "https://github.com/sixarm/map-macro-rust-crate/"
